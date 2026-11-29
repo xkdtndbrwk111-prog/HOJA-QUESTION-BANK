@@ -143,7 +143,7 @@ social=cat['subjects']['social'];social['units']=14;social['questions']=673
 social['paths'] += ['social/grade5/semester2/'+x['id']+'/' for x in reports];write(p,cat)
 p=R/'workflow/state.json';state=read(p);state['registeredApproved']={'units':38,'questions':1411};state['teacherApprovedIncludingUnregistered']={'units':38,'questions':1411};state['lastUpdated']='2026-11-29'
 rp='workflow/soc5-216-approval-report.json'
-state['workstreams'].append({'id':'social-grade5-296','name':'사회 5-2 1-1~2-1 216문항','status':'APPROVED_GITHUB_REGISTERED','entry':rp,'evidence':[rp]+['approved/social/grade5/semester2/'+r['id']+'/manifest.json' for r in reports],'facts':['교사 승인 4단원 216문항; 검수 데이터와 원래 ZIP의 학생용 문항 데이터 전수 일치','이미지 26종, 그림 문제 35개 C 좌우 고정'], 'next':['정본 런타임 재생성 및 독립 렌더링 시험','교사 출처 확인 승인 기록, 활성 카탈로그 발행']})
+state['workstreams'].append({'id':'social-grade5-216','name':'사회 5-2 1-1~2-1 216문항','status':'APPROVED_GITHUB_REGISTERED','entry':rp,'evidence':[rp]+['approved/social/grade5/semester2/'+r['id']+'/manifest.json' for r in reports],'facts':['교사 승인 4단원 216문항; 검수 데이터와 원래 ZIP의 학생용 문항 데이터 전수 일치','이미지 26종, 그림 문제 35개 C 좌우 고정'], 'next':['정본 런타임 재생성 및 독립 렌더링 시험','교사 출처 확인 승인 기록, 활성 카탈로그 발행']})
 write(p,state)
 report={'status':'APPROVED_SOURCE_RECONSTRUCTED','teacherApproval':'APPROVED','approvalDate':'2026-11-29','sourceReviewDataSha256':inputs,'originalCandidateStudentFieldComparison':'216/216 matched locally','sourceAuditFiles':'not transferred; candidate ZIP digests retained','units':reports,'questions':216,'assets':26,'imageQuestionsSplit':35,'actualBrowser':'NOT_RUN','publicMediaRights':'Teacher confirmed all sources; independent audit not performed','runtime':'NOT_YET_BUILT'}
 write(R/rp,report)
