@@ -1,0 +1,84 @@
+{
+  "status": "APPROVED_SOURCE_RECONSTRUCTED",
+  "teacherApproval": "APPROVED",
+  "approvalDate": "2026-11-29",
+  "sourceReviewDataSha256": {
+    "review-data.js": "45686e560b748e86a4c857b82881ed99fde9f14a9aaa795b8ffef318a3fb5bb0",
+    "unit-meta.js": "857468beccdf74494c0de75212d7dc535ab3153cb2d550917fada9ba4d2840d2",
+    "render-tags.js": "5046c77d38264b81b68ffdabcb898552dd1b4ec7f886c7d581596b3ab2e5ecb1"
+  },
+  "originalCandidateStudentFieldComparison": "216/216 matched locally",
+  "sourceAuditFiles": "not transferred; candidate ZIP digests retained",
+  "units": [
+    {
+      "id": "soc5-s2-u1-1-common",
+      "title": "선사 시대와 고조선 사람들의 생활 모습",
+      "questions": 46,
+      "types": {
+        "MCQ": 31,
+        "OX": 12,
+        "SHORT": 3
+      },
+      "assets": 7,
+      "imageQuestionsSplit": 11,
+      "soloEffective": 31,
+      "teamEffective": 34,
+      "archiveSha256": "6e2cb3a7b57fc4a51e30c6023c7b00adcca0bbe893a044f89f7805302283e533",
+      "sourceCandidateSha256": "503010c3c39c880301bdd756945077ce7f0dc90ead95c38d0470936c07889375"
+    },
+    {
+      "id": "soc5-s2-u1-2-common",
+      "title": "고대 사람들의 생활 모습",
+      "questions": 57,
+      "types": {
+        "MCQ": 39,
+        "OX": 14,
+        "SHORT": 4
+      },
+      "assets": 6,
+      "imageQuestionsSplit": 8,
+      "soloEffective": 39,
+      "teamEffective": 43,
+      "archiveSha256": "731a27c44d4685cc944941e0abb472c83573a8a767e19b9215fb014c51a40d4b",
+      "sourceCandidateSha256": "83bb2ef282c367cdbaab92784d2e8ad3aab0c907684d4cbd1e4094035830f9a1"
+    },
+    {
+      "id": "soc5-s2-u1-3-common",
+      "title": "고려 시대 사회 모습과 사람들의 생활 모습",
+      "questions": 52,
+      "types": {
+        "MCQ": 35,
+        "OX": 14,
+        "SHORT": 3
+      },
+      "assets": 6,
+      "imageQuestionsSplit": 8,
+      "soloEffective": 36,
+      "teamEffective": 39,
+      "archiveSha256": "3f0a8d496ff563e5608cb5c33695db1304a09996e61ad786d74634bcf3a9e91a",
+      "sourceCandidateSha256": "0f61e22cc446f4836a13005a39a90dde680bce2da291a28e4dda65bf98c9128d"
+    },
+    {
+      "id": "soc5-s2-u2-1-common",
+      "title": "조선 시대의 유교 문화",
+      "questions": 61,
+      "types": {
+        "MCQ": 42,
+        "OX": 15,
+        "SHORT": 4
+      },
+      "assets": 7,
+      "imageQuestionsSplit": 8,
+      "soloEffective": 42,
+      "teamEffective": 46,
+      "archiveSha256": "ac5c5fef7c1517eb0eda6b2eacd8c02f7d0fb3561ce91575e8c2ecfe637c7342",
+      "sourceCandidateSha256": "2ff565598c5053f5323ec339bc2d2d4cdebb61a1f26e6dd7eaa647f4a0963abd"
+    }
+  ],
+  "questions": 216,
+  "assets": 26,
+  "imageQuestionsSplit": 35,
+  "actualBrowser": "NOT_RUN",
+  "publicMediaRights": "Teacher confirmed all sources; independent audit not performed",
+  "runtime": "NOT_YET_BUILT"
+}

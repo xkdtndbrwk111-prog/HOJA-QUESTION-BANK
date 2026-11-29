@@ -1,15 +1,15 @@
 {
   "schemaVersion": "hoja-resume-v1",
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-11-29",
   "branch": "main",
   "activeWorkstream": "korean-grade5-four-stories",
   "registeredApproved": {
-    "units": 34,
-    "questions": 1195
+    "units": 38,
+    "questions": 1411
   },
   "teacherApprovedIncludingUnregistered": {
-    "units": 29,
-    "questions": 899
+    "units": 38,
+    "questions": 1411
   },
   "rendererCurrent": "v0.2.0-review.1",
   "workstreams": [
@@ -226,6 +226,27 @@
       "next": [
         "정본 런타임 재생성 및 독립 렌더링 시험",
         "권리 상태 보존, 활성 카탈로그 발행"
+      ]
+    },
+    {
+      "id": "social-grade5-216",
+      "name": "사회 5-2 1-1~2-1 216문항",
+      "status": "APPROVED_GITHUB_REGISTERED",
+      "entry": "workflow/soc5-216-approval-report.json",
+      "evidence": [
+        "workflow/soc5-216-approval-report.json",
+        "approved/social/grade5/semester2/soc5-s2-u1-1-common/manifest.json",
+        "approved/social/grade5/semester2/soc5-s2-u1-2-common/manifest.json",
+        "approved/social/grade5/semester2/soc5-s2-u1-3-common/manifest.json",
+        "approved/social/grade5/semester2/soc5-s2-u2-1-common/manifest.json"
+      ],
+      "facts": [
+        "교사 승인 4단원 216문항; 검수 데이터와 원래 ZIP의 학생용 문항 데이터 전수 일치",
+        "이미지 26종, 그림 문제 35개 C 좌우 고정"
+      ],
+      "next": [
+        "정본 런타임 재생성 및 독립 렌더링 시험",
+        "교사 출처 확인 승인 기록, 활성 카탈로그 발행"
       ]
     }
   ],

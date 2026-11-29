@@ -1,0 +1,1 @@
+const UNIT_META={"soc5-2-common-u1-1-prehistoric":{"label":"5학년 1-1","title":"선사 시대와 고조선 사람들의 생활 모습","count":46},"soc5-2-common-u1-2-ancient":{"label":"5학년 1-2","title":"고대 사람들의 생활 모습","count":57},"soc5-2-common-u1-3-goryeo":{"label":"5학년 1-3","title":"고려 시대 사회 모습과 사람들의 생활 모습","count":52},"soc5-2-common-u2-1-joseon":{"label":"5학년 2-1","title":"조선 시대의 유교 문화","count":61}};

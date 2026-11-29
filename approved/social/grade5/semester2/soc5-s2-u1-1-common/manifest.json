@@ -1,0 +1,29 @@
+{
+  "id": "soc5-s2-u1-1-common",
+  "releaseId": "soc5-s2-u1-1-common-teacher-20261129-r1",
+  "teacherApproval": "APPROVED",
+  "approvalDate": "2026-11-29",
+  "gameDeployment": "NOT_DEPLOYED",
+  "sourceRevision": 4,
+  "effectiveRevision": 5,
+  "questions": 46,
+  "types": {
+    "MCQ": 31,
+    "OX": 12,
+    "SHORT": 3
+  },
+  "assets": 7,
+  "archive": "soc5-s2-u1-1-common-teacher-approved-20261129-r1.zip",
+  "archiveBytes": 435990,
+  "archiveSha256": "6e2cb3a7b57fc4a51e30c6023c7b00adcca0bbe893a044f89f7805302283e533",
+  "gitBlobSha": "6e815405336156a85d30c0e16006f96fe6181ceb",
+  "sourceCandidateSha256": "503010c3c39c880301bdd756945077ce7f0dc90ead95c38d0470936c07889375",
+  "sourceReviewDataSha256": "45686e560b748e86a4c857b82881ed99fde9f14a9aaa795b8ffef318a3fb5bb0",
+  "effectiveCartridge": "effective/cartridge.json",
+  "effectiveAssets": "effective/assets/",
+  "reviewedPresentation": "presentation/renderer-data.html",
+  "reviewedPresentationSha256": "9f151d4d27981ca15e8b990a37342c6dcfa360f434b1353d967c2191f8eb8786",
+  "approvedLayout": "presentation/layout-preferences.json",
+  "publicMediaRights": "TEACHER_CONFIRMED_ALL_SOURCES_NOT_INDEPENDENTLY_AUDITED",
+  "liveGameTest": "NOT_RUN"
+}
