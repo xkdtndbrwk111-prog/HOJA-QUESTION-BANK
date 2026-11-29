@@ -1,8 +1,8 @@
 {
  "schemaVersion": "hoja-active-cartridge-catalog-v1",
  "sourceRepo": "xkdtndbrwk111-prog/HOJA-QUESTION-BANK",
- "sourceCommit": "fdf6081715fd01b00389f4b64c08bfe5221bba4f",
- "deploymentId": "HOJA15-REMOTE-34-20261128-R4",
+ "sourceCommit": "e633427ceda62f27c0cadef60f7b3253c52b3265",
+ "deploymentId": "HOJA15-REMOTE-38-20261129-R5",
  "entries": [
   {
    "cartridgeId": "eng5-ham-u10",
@@ -437,6 +437,78 @@
    "contentPath": "game-runtime/approved-packages/v1/sci5-s2-u4-common.json"
   },
   {
+   "cartridgeId": "soc5-s2-u1-1-common",
+   "title": "선사 시대와 고조선 사람들의 생활 모습",
+   "subject": "social",
+   "subjectLabel": "사회",
+   "grade": 5,
+   "semester": 2,
+   "publisher": "공통(천재 김정인·비상 설규주 형성평가 재구성)",
+   "author": null,
+   "unit": 1,
+   "subunit": 1,
+   "questionCount": 46,
+   "effectiveSha256": "4ba75b6be4fb9a95a8edf7ac5e0d4fa1882b4020a763a6bc7253d04a6ec30000",
+   "releaseId": "soc5-s2-u1-1-common-teacher-20261129-r1",
+   "deploymentStatus": "DEPLOYED",
+   "packageSha256": "53bdb44fe521cdfac617d5fa95c22980471e5ef6dbdd60b83f9adda499db0eb4",
+   "contentPath": "game-runtime/approved-packages/v1/soc5-s2-u1-1-common.json"
+  },
+  {
+   "cartridgeId": "soc5-s2-u1-2-common",
+   "title": "고대 사람들의 생활 모습",
+   "subject": "social",
+   "subjectLabel": "사회",
+   "grade": 5,
+   "semester": 2,
+   "publisher": "공통(천재 김정인·비상 설규주 형성평가 재구성)",
+   "author": null,
+   "unit": 1,
+   "subunit": 2,
+   "questionCount": 57,
+   "effectiveSha256": "cecd74fcdcb90dd252adb2bd19731a83ce83ea5993827c33f52333f0630f5b00",
+   "releaseId": "soc5-s2-u1-2-common-teacher-20261129-r1",
+   "deploymentStatus": "DEPLOYED",
+   "packageSha256": "30f41ed1cddd3cb20672ac16cee0884938b959f2785c3d18fd84a1383be91405",
+   "contentPath": "game-runtime/approved-packages/v1/soc5-s2-u1-2-common.json"
+  },
+  {
+   "cartridgeId": "soc5-s2-u1-3-common",
+   "title": "고려 시대 사회 모습과 사람들의 생활 모습",
+   "subject": "social",
+   "subjectLabel": "사회",
+   "grade": 5,
+   "semester": 2,
+   "publisher": "공통(천재 김정인·비상 설규주 형성평가 재구성)",
+   "author": null,
+   "unit": 1,
+   "subunit": 3,
+   "questionCount": 52,
+   "effectiveSha256": "535082f7523eadf5b18535e3ee25b9628bc5856437e9843d9fdaa0cf29e1a519",
+   "releaseId": "soc5-s2-u1-3-common-teacher-20261129-r1",
+   "deploymentStatus": "DEPLOYED",
+   "packageSha256": "cdeb3a5d8dd4823eb30c6202a95fd660cd37c49dfe1fba3d7355840f020de050",
+   "contentPath": "game-runtime/approved-packages/v1/soc5-s2-u1-3-common.json"
+  },
+  {
+   "cartridgeId": "soc5-s2-u2-1-common",
+   "title": "조선 시대의 유교 문화",
+   "subject": "social",
+   "subjectLabel": "사회",
+   "grade": 5,
+   "semester": 2,
+   "publisher": "공통(천재 김정인·비상 설규주 형성평가 재구성)",
+   "author": null,
+   "unit": 2,
+   "subunit": 1,
+   "questionCount": 61,
+   "effectiveSha256": "bbb9aa87c75d9bf602400fd11b421afba6e66d2250dfd45ab32caea87d620dec",
+   "releaseId": "soc5-s2-u2-1-common-teacher-20261129-r1",
+   "deploymentStatus": "DEPLOYED",
+   "packageSha256": "59de807dc4ed31c14660945defaf033e3d486b49a30ff30a14fe5a4ecd81952f",
+   "contentPath": "game-runtime/approved-packages/v1/soc5-s2-u2-1-common.json"
+  },
+  {
    "cartridgeId": "soc5-s2-u2-2-common",
    "title": "초등학교 사회 5-2 (출판사 공통) 2. 달라지는 시대, 변화하는 생활 모습 - 조선 후기 사회 변화와 개항기 생활 모습",
    "subject": "social",
@@ -621,6 +693,6 @@
  "contentSource": {
   "kind": "GITHUB_RAW_PINNED_V1",
   "repo": "xkdtndbrwk111-prog/HOJA-QUESTION-BANK",
-  "commit": "c64b11712f24113e5149355ec0c2509cc07360f3"
+  "commit": "b8030310bf2f7af6f3fda50a41f98d9b4e916467"
  }
 }
