@@ -1,6 +1,6 @@
 {
  "schemaVersion": "hoja-game-runtime-packages-v1",
- "sourceCommit": "fdf6081715fd01b00389f4b64c08bfe5221bba4f",
+ "sourceCommit": "e633427ceda62f27c0cadef60f7b3253c52b3265",
  "packages": [
   {
    "cartridgeId": "eng5-ybm-kim-u10",
@@ -163,6 +163,30 @@
    "path": "game-runtime/approved-packages/v1/soc5-s2-u3-2-common.json",
    "bytes": 236767,
    "sha256": "b036450c94927d3724d4db04627cc9ea20b12a80fee22f19ce941b861ce0a2bd"
+  },
+  {
+   "cartridgeId": "soc5-s2-u1-1-common",
+   "path": "game-runtime/approved-packages/v1/soc5-s2-u1-1-common.json",
+   "bytes": 481466,
+   "sha256": "53bdb44fe521cdfac617d5fa95c22980471e5ef6dbdd60b83f9adda499db0eb4"
+  },
+  {
+   "cartridgeId": "soc5-s2-u1-2-common",
+   "path": "game-runtime/approved-packages/v1/soc5-s2-u1-2-common.json",
+   "bytes": 510299,
+   "sha256": "30f41ed1cddd3cb20672ac16cee0884938b959f2785c3d18fd84a1383be91405"
+  },
+  {
+   "cartridgeId": "soc5-s2-u1-3-common",
+   "path": "game-runtime/approved-packages/v1/soc5-s2-u1-3-common.json",
+   "bytes": 495660,
+   "sha256": "cdeb3a5d8dd4823eb30c6202a95fd660cd37c49dfe1fba3d7355840f020de050"
+  },
+  {
+   "cartridgeId": "soc5-s2-u2-1-common",
+   "path": "game-runtime/approved-packages/v1/soc5-s2-u2-1-common.json",
+   "bytes": 547133,
+   "sha256": "59de807dc4ed31c14660945defaf033e3d486b49a30ff30a14fe5a4ecd81952f"
   },
   {
    "cartridgeId": "soc6-s2-u3-1-common",
